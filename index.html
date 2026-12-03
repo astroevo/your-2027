@@ -2,6 +2,10 @@
 <meta name="robots" content="noindex"><title>Your 2027</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap">
 <style>
+#parts{list-style:none;margin:14px 0 0;padding:0}#parts li{border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px 14px;margin:0 0 10px}#parts li.done{background:#eef4ea;border-color:#a9c29a}
+#parts .t{font-weight:600;display:flex;gap:8px;justify-content:space-between;margin:0 0 8px}#parts .s{font-weight:500;font-size:13px;color:var(--gold);white-space:nowrap}#parts li.done .s{color:#3f6b2c}
+.three{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px}.three .btn,.three button{padding:11px 6px;font-size:14.5px;margin:0}.three .btn.line{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 :root{--ink:#3b3447;--gold:#8a6420;--line:#d8b98a;--soft:#6a6174;--blue:#2f6db5}
 *{box-sizing:border-box}body{margin:0;background:#fbf3e6 url(assets/page.jpg) center/cover fixed;color:var(--ink);font:16px/1.6 Inter,sans-serif}
 main{max-width:680px;margin:0 auto;padding:44px 18px 80px}
@@ -27,7 +31,7 @@ iframe{width:100%;height:72vh;border:1px solid var(--line);border-radius:10px;ba
 </style></head><body><main>
 <div class="k">BEYOND THE SYMBOL</div><h1>YOUR 2027</h1><div class="sub">what the year brings you, month by month</div>
 
-<section class="card"><h2>How it works</h2><ol class="how"><li>Type your birth details. The page calculates your whole 2027.</li><li>Copy it all into ChatGPT or Claude, which writes your year in eight parts.</li><li>Paste the parts back here. The page checks them, draws your charts and makes your PDF.</li></ol><p class="small">It takes about 20 to 30 minutes. A computer with Chrome works best.</p></section>
+<section class="card"><h2>How it works</h2><ol class="how"><li>Type your birth details. The page calculates your whole 2027.</li><li>Send the eight parts to ChatGPT or Claude, one by one. It writes your year.</li><li>Paste the answers back here. The page checks them, draws your charts and makes your PDF.</li></ol><p class="small">It takes about 20 to 30 minutes. A computer with Chrome works best.</p></section>
 
 <section class="card" id="calc"><h2><b>1</b>Your birth details</h2>
     <div class="field"><label for="meName">Your first name</label>
@@ -43,13 +47,14 @@ iframe{width:100%;height:72vh;border:1px solid var(--line);border-radius:10px;ba
 <button id="calcBtn" type="button">Calculate my 2027</button><p class="calcmsg" id="calcMsg" aria-live="polite"></p></section>
 
 <section class="card off" id="s2"><h2><b>2</b>Have it written</h2><p class="big" id="glance"></p><p class="warn off" id="edge">Your Rising sign sits right on a border. If the birth time is off by a few minutes, every house changes. Check the time before you go on.</p>
-<p><b>ChatGPT:</b> tap the button. The chat opens with your text already in it. Press send. <b>Claude:</b> the chat opens empty. Click in the box, paste, and send. If ChatGPT is empty too, do the same: your text is already copied (Ctrl+V, or Cmd+V on a Mac; on a phone, hold and choose Paste).</p><p> Each time it stops, type <b>continue</b>, until it says your year is complete (eight parts).</p>
-<div class="two"><a class="btn" id="gpt" href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT with my text</a><a class="btn" id="cla" href="https://claude.ai/new" target="_blank" rel="noopener">Copy and open Claude</a></div><button id="cp" class="line" type="button">Only copy</button><p class="note" id="n2" aria-live="polite"></p><p class="small off" id="noopen">Nothing opened? Your text is still copied. Open a new tab in your browser, type <b>chatgpt.com</b> or <b>claude.ai</b>, and paste it there. If the copy did not work, use this box: click in it, select all and copy.</p><textarea id="hand" class="off" readonly aria-label="The text to copy"></textarea>
+<p>Your year is written in eight parts. Send them one by one. Each part carries its own instructions and dates, so nothing can be forgotten, and it does not matter if it opens in a new chat.</p>
+<p><b>ChatGPT:</b> tap the button. The chat opens with the text already in it. Press send, wait for the answer, copy it, and paste it in step 3 below. Then do the next part. <b>Claude:</b> the chat opens empty. Paste and send. The text is also copied for you every time, so if ChatGPT opens empty, just paste.</p>
+<ol id="parts"></ol><p class="note" id="n2" aria-live="polite"></p><p class="small off" id="noopen">Nothing opened? Your text is still copied. Open a new tab in your browser, type <b>chatgpt.com</b> or <b>claude.ai</b>, and paste it there. If the copy did not work, use this box: click in it, select all and copy.</p><textarea id="hand" class="off" readonly aria-label="The text to copy"></textarea>
 <details><summary>See what was calculated for you</summary><pre id="rawText"></pre></details></section>
 
-<section class="card off" id="s3"><h2><b>3</b>Paste it back</h2><p>Use the copy button under each answer. Paste all eight parts here, one under the other. The order does not matter.</p>
+<section class="card off" id="s3"><h2><b>3</b>Paste it back</h2><p>Use the copy button under each answer. Paste all eight answers here, one under the other. The order does not matter, and this page remembers them.</p>
 <textarea id="box" aria-label="Paste the eight parts here"></textarea><button id="mk" type="button">Make my book</button><p class="note" id="n3" aria-live="polite"></p>
-<div id="fix" class="off"><p><b id="fixh"></b></p><ol id="miss"></ol><p>Copy this list, send it in the same chat, and paste the answer under the rest. Then tap Make my book again.</p><button id="cpfix" type="button">Copy the missing list</button></div></section>
+<div id="fix" class="off"><p><b id="fixh"></b></p><ol id="miss"></ol><p>Copy this list with its data, send it in any chat, and paste the answer under the rest. Then tap Make my book again.</p><button id="cpfix" type="button">Copy the missing list</button></div></section>
 
 <section class="card off" id="s4"><h2><b>4</b>Your book</h2><button id="pdf" type="button">Save as PDF</button>
 <p class="small">In the window that opens choose <b>Save as PDF</b>, paper size <b>A4</b>, margins <b>Default</b>, and keep <b>Background graphics</b> on.</p><iframe id="fr" title="Your 2027"></iframe></section>
@@ -134,7 +139,7 @@ function readPerson(prefix, whose){
 
 
 attachCity('me');
-var PY = null, PROMPT = '', FULL = '', REP = '', DOC = '';
+var PY = null, PROMPT = '', CUR = '', PARTS = [], SENT = {}, REP = '', DOC = '';
 var C = 'https://cdn.jsdelivr.net/pyodide/v0.26.4/full/';
 function engine(){
   if (!PY) PY = (async function(){
@@ -155,9 +160,11 @@ $('calcBtn').addEventListener('click', async function(){
   var p = readPerson('me', 'your'); if (!p) return;
   var b = this; b.disabled = true; msg('Calculating your year. The first time takes up to a minute.');
   try {
-    var py = await engine(); var r = call(py, 'prepare', JSON.stringify(p));
-    FULL = PROMPT + r.text + '\n\nEND OF INSTRUCTIONS AND DATA\n';
-    $('gpt').href = 'https://chatgpt.com/?prompt=' + encodeURIComponent(FULL).replace(/%20/g,'+').replace(/%2C/g,',').replace(/%3A/g,':').replace(/%2F/g,'/').replace(/%3F/g,'?').replace(/%40/g,'@').replace(/%3B/g,';');
+    var py = await engine(); var r = call(py, 'prepare', JSON.stringify(Object.assign({ prompt: PROMPT }, p)));
+    PARTS = r.parts; var key = [p.name, p.date, p.time, p.place].join('|');
+    try { SENT = JSON.parse(localStorage.getItem('y27sent')) || {}; } catch(e) { SENT = {}; }
+    if (SENT.key !== key) SENT = { key: key };
+    drawParts();
     $('glance').innerHTML = 'Sun in ' + r.sun + ', Moon in ' + r.moon + ', Rising ' + r.rising + '<br>' + r.total + ' sky events checked, the ' + r.moments + ' that count for you kept';
     $('edge').classList.toggle('off', !r.edge); $('rawText').textContent = r.text;
     $('s2').classList.remove('off'); $('s3').classList.remove('off'); msg('Done.'); $('s2').scrollIntoView({behavior:'smooth'});
@@ -170,17 +177,34 @@ async function copy(t, where, ok){
   catch(e) { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
   $(where).textContent = ok;
 }
-$('cp').onclick = function(){ copyNow('Copied.'); };
+var MARK = [['CHART','URANUS'],['SATURN','JUPITER'],['NODES','MARS'],['VENUS','SUN'],['ECLIPSES','MONTH April'],['MONTH May','MONTH December'],['FINAL','PAGE December'],['STORY','SEASON']];
+function chatUrl(t){ return 'https://chatgpt.com/?prompt=' + encodeURIComponent(t).replace(/%20/g,'+').replace(/%2C/g,',').replace(/%3A/g,':').replace(/%2F/g,'/').replace(/%3F/g,'?').replace(/%40/g,'@').replace(/%3B/g,';'); }
+function drawParts(){
+  $('parts').innerHTML = PARTS.map(function(x, i){ return '<li data-i="' + i + '"><div class="t"><span>Part ' + (i + 1) + '. ' + esc(x.title) + '</span><span class="s"></span></div><div class="three"><a class="btn" data-c="g" href="' + esc(chatUrl(x.text)) + '" target="_blank" rel="noopener">ChatGPT</a><a class="btn line" data-c="c" href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a><button class="line" type="button">Copy</button></div></li>'; }).join('');
+  $('parts').querySelectorAll('a').forEach(function(a){ a.addEventListener('click', openChat); });
+  $('parts').querySelectorAll('button').forEach(function(b){ b.onclick = function(){ take(b, 'Part ' + (pick(b) + 1) + ' is copied. Paste it in your chat and send.'); }; });
+  ticks();
+}
+function pick(el){ return +el.closest('li').dataset.i; }
+function ticks(){
+  var t = $('box').value;
+  $('parts').querySelectorAll('li').forEach(function(li){
+    var i = +li.dataset.i, back = MARK[i].every(function(m){ return new RegExp('@@\\s*' + m.replace(' ', '\\s+') + '\\b', 'i').test(t); });
+    li.classList.toggle('done', back); li.querySelector('.s').textContent = back ? '\u2713 pasted back' : SENT[i] ? 'sent' : '';
+  });
+}
+function take(el, ok){ var i = pick(el); CUR = PARTS[i].text; SENT[i] = 1; try { localStorage.setItem('y27sent', JSON.stringify(SENT)); } catch(e) {} copyNow(ok); ticks(); }
 function copyNow(ok){   // copies at once, while this page still has the focus, then lets the link open
-  var a = document.createElement('textarea'); a.value = FULL; a.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(a); a.focus(); a.select(); a.setSelectionRange(0, FULL.length);
+  var a = document.createElement('textarea'); a.value = CUR; a.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(a); a.focus({preventScroll:true}); a.select(); a.setSelectionRange(0, CUR.length);
   var done = false; try { done = document.execCommand('copy'); } catch(e) {} a.remove();
-  if (!done && navigator.clipboard) navigator.clipboard.writeText(FULL).catch(function(){});
-  $('n2').textContent = ok; $('noopen').classList.remove('off'); $('hand').value = FULL; $('hand').classList.remove('off');
+  if (!done && navigator.clipboard) navigator.clipboard.writeText(CUR).catch(function(){});
+  $('n2').textContent = ok; $('noopen').classList.remove('off'); $('hand').value = CUR; $('hand').classList.remove('off');
 }
 // Opens the chat in a new tab. If the browser blocks new tabs, this page is still in front after a moment: then the chat opens right here.
 function openChat(e){
   var url = this.href, left = false, mark = function(){ left = true; };
-  copyNow(this.id === 'gpt' ? 'ChatGPT is opening with your text. Press send there. If the box is empty, paste: it is already copied.' : 'Copied. Claude is opening. Paste it there and send.');
+  var n = pick(this) + 1;
+  take(this, this.dataset.c === 'g' ? 'Part ' + n + ': ChatGPT is opening with the text. Press send there. If the box is empty, paste: it is already copied.' : 'Part ' + n + ' is copied. Claude is opening. Paste it there and send.');
   if (e.metaKey || e.ctrlKey || e.shiftKey) return;
   window.addEventListener('blur', mark); document.addEventListener('visibilitychange', mark); window.addEventListener('pagehide', mark);
   setTimeout(function(){
@@ -191,9 +215,8 @@ function openChat(e){
     setTimeout(function(){ location.href = url; }, 900);
   }, 1300);
 }
-$('gpt').addEventListener('click', openChat); $('cla').addEventListener('click', openChat);
-$('cpfix').onclick = function(){ copy(REP, 'n3', 'Copied. Send it in the same chat.'); };
-$('box').addEventListener('input', function(){ try { localStorage.setItem('y27text', this.value); } catch(e) {} });
+$('cpfix').onclick = function(){ copy(REP, 'n3', 'Copied. Send it in ChatGPT or Claude.'); };
+$('box').addEventListener('input', function(){ try { localStorage.setItem('y27text', this.value); } catch(e) {} ticks(); });
 try { var sv = JSON.parse(localStorage.getItem('y27me')); if (sv) { $('meName').value = sv.p.name; $('meDate').value = sv.p.date; $('meTime').value = sv.p.time; $('meCity').value = sv.p.place; places.me = sv.place; msg('Welcome back. Tap Calculate to go on where you left off.'); if (localStorage.getItem('y27back')) { localStorage.removeItem('y27back'); setTimeout(function(){ $('calcBtn').click(); }, 50); } } } catch(e) {}
 try { $('box').value = localStorage.getItem('y27text') || ''; } catch(e) {}
 $('mk').addEventListener('click', async function(){

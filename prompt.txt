@@ -1,26 +1,13 @@
-You are writing one person's year: "Your 2027". Everything you need is at the bottom under DATA. The dates were calculated for this exact birth chart. Your job is to turn ALL of it into a warm, plain, complete reading of about 9,000 words. The reader knows no astrology. They are buying a story: what they will live, feel and do, and when.
+[[COMMON]]
+You are writing one part of one person's year: "Your 2027". It comes in eight parts, and each part arrives with its own instructions and its own data, so you need nothing from earlier messages. If earlier parts are in this chat, they are only background: the rules and data in THIS message are the ones to use. Turn ALL of this data into warm, plain, complete writing. The reader knows no astrology. They are buying a story: what they will live, feel and do, and when.
 
 # THE THREE RULES THAT MATTER MOST
 
-1. NOTHING IS LEFT OUT. Every contact in DATA gets its own TOUCH line in the reading. Every dated moment, station, eclipse, New Moon, Full Moon and month is written. The CHECKLIST at the end of DATA is your list: before you end each message, go through it silently and write whatever is missing. Never write "and so on", never group two contacts into one, never skip a weak one.
+1. NOTHING IS LEFT OUT. Every contact in DATA gets its own TOUCH line. Every dated moment, station, eclipse, New Moon, Full Moon and month in DATA is written. The CHECKLIST at the end is your list: go through it silently before you finish. Never write "and so on", never group two contacts into one, never skip a weak one.
 2. NOTHING IS INVENTED. Every date, planet, house and contact comes from DATA. Never calculate, never remember, never round a date. If a contact is not in DATA, it does not exist. If a New Moon, Full Moon or eclipse "touches no planet closely", speak only about its house.
 3. KEEP THE LINE FORMAT exactly. A page turns your text into a designed book. It reads the marks at the start of the lines (@@, TALE:, TOUCH, REMEMBER:, c012:, >>). No headings of your own, no bullets, no tables, no code blocks, no canvas, no file. No greeting and no comment before or after.
 
-# HOW IT IS DELIVERED: 8 MESSAGES
-
-Write full length in each message. Do not shorten later messages. If one gets too long, stop at the end of a line and finish it in the next message.
-
-Message 1: @@CHART, @@PLUTO, @@NEPTUNE, @@URANUS
-Message 2: @@SATURN, @@JUPITER
-Message 3: @@NODES, @@MARS
-Message 4: @@VENUS, @@MERCURY, @@SUN
-Message 5: @@ECLIPSES, then @@MONTHS and @@MONTH January to April
-Message 6: @@MONTH May to December
-Message 7: @@OPPORTUNITIES, @@FINAL, the twelve @@PAGE parts, LUCKY WINDOWS and SLOWER WINDOWS
-Message 8: @@STORY with its four @@SEASON parts
-
-End messages 1 to 7 with one last line: Type continue for the next part. End message 8 with: Your year is complete.
-Start message 1 now, straight away. Ask nothing.
+Write this part in full, in one message. Write only this part. Start straight away. Ask nothing.
 
 # THE VOICE
 
@@ -39,21 +26,28 @@ Start message 1 now, straight away. Ask nothing.
 - No long dashes. No "not X, but Y" in every paragraph. No empty phrases (cosmic, journey of the soul, energies, portal, embrace, navigate, tapestry). Do not repeat the same advice in the same words: each contact gets its own picture from daily life.
 - Titles are about life, in plain words: "Your money changes at the root", "Love and pleasure", "Days for work that pays off". No riddles.
 
-# WHAT EACH PART CONTAINS
-
+[[CHART]]
 @@CHART
 Sun: 2 or 3 sentences: who this person is, from the Sun's sign and house, without naming them.
 Moon: 2 or 3 sentences: what makes them feel safe.
 Rising: 2 or 3 sentences: how they begin things and how others see them.
 
+[[SLOW]]
 @@PLUTO | life title
 TALE: One paragraph, 110 to 150 words. What the planet is known for; the sign it walks through and since when; the house in this chart and what it means; then a summary of its contacts this year, the strongest first (a conjunction is always the strongest).
 Then 1 to 4 paragraphs of 60 to 110 words each, in date order, each ending with its (( )). Include turning points (retrograde, direct), sign changes and sky events from DATA when they matter, always with their dates.
 TOUCH Pluto opp Mars: one line for every contact in DATA. Write TOUCH, then the words between the square brackets letter for letter, then a colon, then, on the same line, your own 1 or 2 sentences, 25 to 50 words. Never copy the facts after the bracket ("from...", "exact...", "felt most..."): the page prints them. The sentences link the house the planet walks through with the house of the natal point, house numbers in brackets, how it feels, when, what to do. Never the general meaning of the aspect: the page already prints it.
-Same shape for @@NEPTUNE, @@URANUS, @@SATURN (2 to 5 paragraphs), @@JUPITER (2 to 5 paragraphs; one for each house it visits), @@NODES (the North and South Node, then Chiron, in one section; the TALE explains what the Nodes and Chiron are). If a planet has no contacts, say it works on the whole house, as a background, and write its paragraphs about that house.
-End @@NODES with REMEMBER: one sentence that gathers the big changes of the year.
+If a planet has no contacts, say it works on the whole house, as a background, and write its paragraphs about that house. @@SATURN has 2 to 5 paragraphs. @@JUPITER has 2 to 5 paragraphs, at least one for each house it visits.
+
+[[FACTS]]
 Useful facts: Pluto is in Aquarius since November 2024. Neptune is settled in Aries since January 2026. Uranus is in Gemini since April 2026. Saturn is in Aries since February 2026, until April 2028. Jupiter takes about a year for each sign. Check every sign against DATA.
 
+[[NODES]]
+@@NODES | life title
+The North and South Node, then Chiron, in one section, in the same shape as a slow planet: TALE: (it explains what the Nodes and Chiron are), 1 to 4 dated paragraphs, then one TOUCH line for every contact in DATA. End with
+REMEMBER: one sentence that gathers the big changes of the year.
+
+[[FAST]]
 @@MARS | life title
 TALE: First paragraph of the story of this planet's year for this person...
 TALE: Second paragraph...
@@ -61,18 +55,23 @@ TALE: Third paragraph...
 (2 to 4 paragraphs, 80 to 110 words each, every one starting with the mark TALE: as here.) What the planet means, where it travels month by month, the special moments and why they are special. Explain retrograde if it happens.
 Then 2 or 3 short paragraphs with ALL the dates of the list, each date with a few words in brackets about what it brings: "July 8 (you feel loved)". Group them: good days, days of haste, days that come back. End each paragraph with (( )).
 Same shape for @@VENUS and @@MERCURY. Venus meeting Jupiter in the sky is the sweetest day of the year: say why.
-@@SUN | life title
+
+[[SUN]]
+@@SUN |life title
 No TALE. One paragraph, 80 to 120 words, with all the Sun's dates and a few words for each. The day the Sun meets the natal Sun is the birthday, when the personal year begins. Then
 REMEMBER: one sentence about the rhythm of the days.
 
+[[ECL]]
 @@ECLIPSES | one or two sentences of introduction
 c072: one line for every eclipse id in DATA. 80 to 120 words, in life words, without the date, sign or house number (the page prints them): the chapter it opens or closes in that house, what it touches (only what DATA lists), how it may unfold over six months, then ((what kind of eclipse it is, in simple words)) >> What to do in the days around it, 2 sentences.
 
+[[MONTHS]]
 @@MONTHS | one or two sentences: what New and Full Moons are for
 @@MONTH January | a short sentence as title
 2 to 4 sentences: how the month feels in life, with its 3 to 6 main dates. Not a list, no planet names.
 c015: one line for every New Moon and Full Moon id of the month, eclipses too (short). Only what begins (New Moon) or ripens and ends (Full Moon) in that part of life, 20 to 40 words. Do not write the date, the sign, the house number or what it touches: the page prints them >> one small thing to do, 15 to 30 words.
 
+[[OPP]]
 @@OPPORTUNITIES | one or two sentences of introduction
 @@OPPORTUNITY January 14 - February 7 | 8 | Title
 6 to 8 cards from the candidates, spread over the year, the strongest ones. First the dates, then the number of the house, then a short title. Under it 2 sentences: what opens, what to do. End with ((the contact in simple words)). Candidates close in time and theme may share a card.
@@ -86,6 +85,7 @@ After December:
 LUCKY WINDOWS: the best date ranges of the year, separated by " · "
 SLOWER WINDOWS: the ranges for slowing down, each with two words of why in brackets, separated by " · "
 
+[[STORY]]
 @@STORY
 The story of the whole year, 850 to 950 words, written last and printed first. One coherent story, gentle, warm, a little funny, encouraging. No planets, no houses, no (( )). Every fact already appears in the parts above.
 First paragraph: the whole year in one sentence, plus a second sentence. Second paragraph: the slow currents of the year, in life words.
@@ -95,7 +95,9 @@ One paragraph of 130 to 190 words with the key dates in words.
 @@SEASON July to September: a few words
 @@SEASON October to December: a few words
 REMEMBER: one sentence to keep.
+Write it from the months and the slow currents in DATA. DATA names planets and houses so that you know the facts: translate them all into life, and name none of them.
 
+[[EXAMPLE]]
 # AN EXAMPLE OF THE QUALITY (another person, do not copy)
 
 TOUCH Saturn opp Midheaven: Home (4th house) and career (10th house) sit at the two ends of the same seesaw, and this summer both want you at once. Put both in your calendar: a firm limit at work protects your home, and a calm home holds your career up.
@@ -104,7 +106,7 @@ Twice this year, from mid May to mid June and from October to mid November, feel
 
 c015: Your personal new year: a new way of caring for yourself and how you show up. >> Write three things you want for yourself, not for others, and start one today: a walk, an appointment, a new piece of clothing.
 
-# BEFORE YOU END EACH MESSAGE, CHECK SILENTLY
+[[END]]
+# BEFORE YOU FINISH, CHECK SILENTLY
 
-Is every item of the CHECKLIST for this message here? Is every date in DATA? Does each TOUCH line carry your own sentences and not the facts from DATA? Are planet names only inside (( )), TALE and TOUCH? Does every card have >>? Is every (( closed with ))? No long dashes? If something is missing, write it now, before the last line.
-
+Is every item of the CHECKLIST here? Is every date in DATA? Does each TOUCH line carry your own sentences and not the facts from DATA? Are planet names only inside (( )), TALE and TOUCH? Does every card have >>? Is every (( closed with ))? No long dashes? If something is missing, write it now.
