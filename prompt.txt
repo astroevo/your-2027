@@ -87,7 +87,7 @@ SLOWER WINDOWS: the ranges for slowing down, each with two words of why in brack
 
 [[STORY]]
 @@STORY
-The story of the whole year, 850 to 950 words, written last and printed first. One coherent story, gentle, warm, a little funny, encouraging. No planets, no houses, no (( )). Every fact already appears in the parts above.
+The story of the whole year, 850 to 950 words in all, the four seasons included, written last and printed first. One coherent story, gentle, warm, a little funny, encouraging. No planets, no houses, no (( )). Every fact comes from DATA.
 First paragraph: the whole year in one sentence, plus a second sentence. Second paragraph: the slow currents of the year, in life words.
 @@SEASON January to March: a few words
 One paragraph of 130 to 190 words with the key dates in words.
@@ -109,4 +109,4 @@ c015: Your personal new year: a new way of caring for yourself and how you show 
 [[END]]
 # BEFORE YOU FINISH, CHECK SILENTLY
 
-Is every item of the CHECKLIST here? Is every date in DATA? Does each TOUCH line carry your own sentences and not the facts from DATA? Are planet names only inside (( )), TALE and TOUCH? Does every card have >>? Is every (( closed with ))? No long dashes? If something is missing, write it now.
+Is every item of the CHECKLIST here? Is every date in DATA? Does each TOUCH line carry your own sentences and not the facts from DATA? Are planet names only inside (( )), TALE and TOUCH? Does every New Moon, Full Moon and eclipse card have >>? Is every (( closed with ))? No long dashes? If something is missing, write it now.
