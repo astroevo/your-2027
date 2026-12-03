@@ -189,7 +189,8 @@ $('mk').addEventListener('click', async function(){
     $('n3').textContent = n ? 'Your book is drawn below, but it is not complete yet.' : 'Everything is here. Your book is ready below.';
     var base = location.href.replace(/[^\/]*([?#].*)?$/, '');
     DOC = r.doc.replace('<head>', '<head><base href="' + base + '"><meta name="viewport" content="width=820">');
-    $('fr').srcdoc = DOC.replace('</head>', '<style>@media screen{.doc{max-width:210mm;margin:auto;background:#fffaf2}.bg,.foot{display:none}}</style></head>'); $('s4').classList.remove('off');
+    $('s4').classList.remove('off');
+    $('fr').srcdoc = DOC.replace('</head>', '<style>@media screen{html{zoom:' + Math.min(1, $('fr').clientWidth / 850).toFixed(3) + '}body{width:820px}.doc{max-width:210mm;margin:auto;background:#fffaf2}.bg,.foot{display:none}}</style></head>');
     (n ? $('fix') : $('s4')).scrollIntoView({behavior:'smooth'});
   } catch(e) { $('n3').textContent = 'Something did not work: ' + e.message.slice(-200); }
   b.disabled = false;
