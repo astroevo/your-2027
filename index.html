@@ -176,11 +176,24 @@ function copyNow(ok){   // copies at once, while this page still has the focus, 
   if (!done && navigator.clipboard) navigator.clipboard.writeText(FULL).catch(function(){});
   $('n2').textContent = ok; $('noopen').classList.remove('off'); $('hand').value = FULL; $('hand').classList.remove('off');
 }
-$('gpt').addEventListener('click', function(){ copyNow('Copied. Paste it in the new chat and send.'); });
-$('cla').addEventListener('click', function(){ copyNow('Copied. Paste it in the new chat and send.'); });
+// Opens the chat in a new tab. If the browser blocks new tabs, this page is still in front after a moment: then the chat opens right here.
+function openChat(e){
+  var url = this.href, left = false, mark = function(){ left = true; };
+  copyNow('Copied. The chat is opening. Paste it there and send.');
+  if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+  window.addEventListener('blur', mark); document.addEventListener('visibilitychange', mark); window.addEventListener('pagehide', mark);
+  setTimeout(function(){
+    window.removeEventListener('blur', mark); document.removeEventListener('visibilitychange', mark);
+    if (left || document.hidden) return;
+    $('n2').textContent = 'Copied. Opening the chat here. Come back to this page when your text is ready.';
+    try { localStorage.setItem('y27back', '1'); } catch(x) {}
+    setTimeout(function(){ location.href = url; }, 900);
+  }, 1300);
+}
+$('gpt').addEventListener('click', openChat); $('cla').addEventListener('click', openChat);
 $('cpfix').onclick = function(){ copy(REP, 'n3', 'Copied. Send it in the same chat.'); };
 $('box').addEventListener('input', function(){ try { localStorage.setItem('y27text', this.value); } catch(e) {} });
-try { var sv = JSON.parse(localStorage.getItem('y27me')); if (sv) { $('meName').value = sv.p.name; $('meDate').value = sv.p.date; $('meTime').value = sv.p.time; $('meCity').value = sv.p.place; places.me = sv.place; msg('Welcome back. Tap Calculate to go on where you left off.'); } } catch(e) {}
+try { var sv = JSON.parse(localStorage.getItem('y27me')); if (sv) { $('meName').value = sv.p.name; $('meDate').value = sv.p.date; $('meTime').value = sv.p.time; $('meCity').value = sv.p.place; places.me = sv.place; msg('Welcome back. Tap Calculate to go on where you left off.'); if (localStorage.getItem('y27back')) { localStorage.removeItem('y27back'); setTimeout(function(){ $('calcBtn').click(); }, 50); } } } catch(e) {}
 try { $('box').value = localStorage.getItem('y27text') || ''; } catch(e) {}
 $('mk').addEventListener('click', async function(){
   if (!$('box').value.trim()) { $('n3').textContent = 'Paste the parts first.'; return; }
