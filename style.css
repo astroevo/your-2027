@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:ital,wght@0,400;0,600;1,400&display=block');
+@font-face{font-family:AstroGlyphs;src:url(assets/AstroGlyphs-500.ttf)}
+@page{size:A4;margin:0}
+.doc{padding:15mm 17mm 17mm;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:root{--ink:#3b3447;--gold:#b5893a;--blue:#2f6db5;--plum:#8a6fa8;--rose:#e8b7b0;--soft:#7a7184}
+html,body{margin:0;background:transparent}
+body{font-family:Inter;color:var(--ink);font-size:10.4px;line-height:1.62;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+/* repeated on every printed page */
+.foot{position:fixed;bottom:8mm;left:0;right:0;text-align:center;font-size:8px;color:var(--gold);letter-spacing:1px;z-index:-1}
+.bg{position:fixed;top:0;left:0;width:210mm;height:297mm;background:url(assets/page.jpg) center/cover;z-index:-2}
+.g{font-family:AstroGlyphs;color:var(--blue)}
+b{font-weight:600}
+
+/* cover */
+.cover{position:relative;height:265mm;break-after:page;text-align:center}
+.cover::before{content:"";position:absolute;top:-15mm;left:-17mm;width:210mm;height:297mm;background:url(assets/cover.jpg) center/cover;z-index:0}
+.cover>*{position:relative;z-index:1}
+.cover::after{content:"";position:absolute;bottom:-16mm;left:-17mm;width:210mm;height:16mm;background:inherit}
+.cover .k{font-size:9px;letter-spacing:3px;color:var(--gold);padding-top:12mm}
+.cover .t{font-family:'Cormorant Garamond';font-weight:500;font-size:44px;letter-spacing:3px;margin:6px 0 2px}
+.cover .s{font-family:'Cormorant Garamond';font-style:italic;color:var(--gold);font-size:19px}
+.cover table{margin:9mm auto 0;width:150mm;border-collapse:collapse;background:rgba(255,250,242,.82);border:1px solid #d8b98a;border-radius:6px;text-align:left}
+.cover th{font-size:8px;letter-spacing:1.6px;color:var(--gold);font-weight:600;padding:7px 14px;width:45%}
+.cover td{font-size:10.5px;padding:7px 14px}
+.cover .wheel{width:118mm;margin:10mm auto 0}
+.cover .wheel svg{width:100%}
+
+/* chapters */
+.ch{break-before:page}
+.ch.story+.ch.story{break-before:auto;margin-top:22px}
+.ch.story .num{break-after:avoid}.ch.story h2,.ch.story .sub{break-after:avoid}
+.num{font-family:'Cormorant Garamond';font-size:52px;color:var(--rose);line-height:.9}
+h2{font-family:'Cormorant Garamond';font-weight:500;font-size:29px;letter-spacing:1.5px;margin:2px 0 3px;line-height:1.1}
+.sub{font-family:'Cormorant Garamond';font-style:italic;color:var(--gold);font-size:17px;margin-bottom:10px}
+h3{font-family:'Cormorant Garamond';font-weight:500;font-size:20px;margin:16px 0 3px;break-after:avoid}
+h3 .g{font-size:18px}
+p{margin:4px 0 7px}
+.rem{border:1px solid #d8b98a;background:rgba(255,250,242,.75);border-radius:6px;padding:9px 14px;margin:12px 0;font-family:'Cormorant Garamond';font-size:15.5px;line-height:1.35;break-inside:avoid}
+.rem .lab,.lab{font-family:Inter;font-size:8px;letter-spacing:1.8px;color:var(--gold);font-weight:600;margin-bottom:3px}
+
+/* the house slice */
+.slice{display:flex;gap:5mm;align-items:center;margin:4px 0 10px;padding:4px 0;break-inside:avoid}
+.slice .fig{flex:0 0 74mm;height:66mm;display:flex;align-items:center;justify-content:center}
+.slice .fig svg{max-width:100%;max-height:100%}
+.dates{flex:1;font-size:9.2px;line-height:1.42}
+.dates .lab{color:var(--blue);font-size:9px;display:flex;align-items:center;gap:5px}
+.dates .lab .g{font-size:22px;letter-spacing:0}
+.expl{font-size:8.4px;color:var(--soft);font-style:italic;margin:1px 0 6px;line-height:1.45}
+ol{list-style:none;padding:0;margin:0}
+li{display:flex;gap:7px;margin-bottom:3px;align-items:flex-start}
+.n{flex:0 0 15px;height:15px;border-radius:50%;border:1.3px solid var(--blue);color:var(--blue);font-size:8.5px;font-weight:600;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+li.hit .n{background:var(--blue);color:#fff}
+li.hit b{color:var(--blue)}
+li.ecl .n{border-color:var(--plum);color:var(--plum)}
+li.ecl b{color:var(--plum)}
+.key{margin-top:7px;font-size:8.4px;color:var(--soft);line-height:1.7}
+.kn,.kt{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}
+.kn{background:var(--ink)}.kt{background:var(--blue)}
+
+/* the year on one page */
+.legend{margin:2px 0 8px}
+.tag{display:inline-block;font-size:7px;letter-spacing:.8px;font-weight:600;padding:2px 6px;border-radius:8px;margin-right:4px;vertical-align:2px;font-family:Inter}
+.tag.luck{background:#f1e2b8;color:#8a6a1f}.tag.slow{background:#f3d3d3;color:#9b4a4a}.tag.big{background:#e1d8f0;color:#5d4a8a}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 9mm}
+.mo{border-left:1.5px solid #d8b98a;padding-left:9px;break-inside:avoid}
+.mo h4{font-family:'Cormorant Garamond';font-weight:500;font-size:17px;letter-spacing:1px;margin:4px 0 0}
+.mo p{margin:1px 0 4px;font-size:9.8px;line-height:1.5}
+.wins{display:grid;grid-template-columns:1fr 1fr;gap:9mm;margin-top:10px;break-inside:avoid}
+.win{border:1px solid #d8b98a;background:rgba(255,250,242,.75);border-radius:6px;padding:9px 13px;font-family:'Cormorant Garamond';font-style:italic;font-size:15px;line-height:1.35}
+
+/* opportunity knocks */
+.intro{font-size:10.2px;margin-bottom:4px}
+.opp{display:flex;gap:5mm;align-items:flex-start;margin:2px 0 3px;break-inside:avoid}
+.mini{flex:0 0 16mm}
+.mini svg{width:100%}
+.ot{flex:1}
+.od{display:inline-block;font-family:'Cormorant Garamond';font-weight:600;font-size:17px;line-height:1.2;color:var(--ink);background:linear-gradient(transparent 62%,#f1dfb6 62%);padding:0 3px}
+.oh{font-size:8px;letter-spacing:1.6px;color:var(--gold);font-weight:600;text-transform:uppercase;margin:1px 0 0}
+.opp h4{font-family:'Cormorant Garamond';font-weight:500;font-size:15.5px;margin:0;line-height:1.2}
+.opp p{margin:0;font-size:9.4px;line-height:1.4}
+.final{margin-top:6px;font-family:'Cormorant Garamond';font-size:15px;line-height:1.35;font-style:italic;text-align:center;break-inside:avoid}
+.keep{break-inside:avoid}
+
+/* your chart on one page */
+.chart h2{margin-top:4px}
+.bigs{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin:8px 0 14px}
+.bigc{border:1px solid #d8b98a;background:rgba(255,250,242,.78);border-radius:6px;padding:10px 12px 8px;position:relative}
+.bg-g{font-family:AstroGlyphs;color:var(--gold);font-size:26px;line-height:1;display:block;margin-bottom:4px}
+.bg-g.asc{font-family:'Cormorant Garamond';font-size:20px;font-weight:600;letter-spacing:1px}
+.bs{font-family:'Cormorant Garamond';font-style:italic;color:var(--gold);font-size:14px;margin-top:-2px}
+.bw{font-family:'Cormorant Garamond';font-size:19px;margin:2px 0 3px}
+.bigc p{font-size:9.4px;line-height:1.5;margin:0}
+.ht{margin-top:4px}
+.hi{font-size:9.4px;color:var(--soft);margin:0 0 7px}
+.hgrid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(6,auto);grid-auto-flow:column;gap:4px 6mm;margin-bottom:16px}
+.hc{display:flex;gap:8px;align-items:center;border-bottom:1px solid #eadcc4;padding:4px 0}
+.hn{flex:0 0 22px;font-family:'Cormorant Garamond';font-size:22px;color:var(--rose);text-align:center;line-height:1}
+.hb{flex:1}
+.hsg{font-family:'Cormorant Garamond';font-size:15px;line-height:1.1}
+.sg{font-family:AstroGlyphs;color:var(--gold);font-size:13px}
+.nat{font-family:AstroGlyphs;color:var(--ink);font-size:12px;margin-left:6px;letter-spacing:2px}
+.ha{font-size:8.8px;color:var(--soft);line-height:1.35}
+.hm{flex:0 0 auto;font-family:AstroGlyphs;color:var(--blue);font-size:16px;letter-spacing:3px}
+.hc.on .hsg{color:var(--ink)}
+.legend2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px 5mm;font-size:9.2px;margin-top:6px}
+.legend2 .lg{font-family:AstroGlyphs;color:var(--blue);font-size:15px;display:inline-block;width:20px}
+.legend2 b{font-weight:600;margin-right:3px}
+
+/* the calendar, month by month */
+.ch.cal .intro{margin-bottom:6px}
+.ckey{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:8.6px;color:var(--soft);margin:4px 0 6px}
+.ckey .k i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.t-usor i,.ev.t-usor{--c:#2f6db5}.t-greu i,.ev.t-greu{--c:#c0605a}.t-intens i,.ev.t-intens{--c:#8a6fa8}
+.t-nou i,.ev.t-nou{--c:#b5893a}.t-plin i,.ev.t-plin{--c:#d9a441}
+.ckey .k i{background:var(--c)}.ckey .star i{background:none;border:1.5px solid var(--blue);border-radius:2px}
+.ckey .k.t-usor i{background:#2f6db5}.ckey .k.t-greu i{background:#c0605a}.ckey .k.t-intens i{background:#8a6fa8}.ckey .k.t-nou i{background:#b5893a}.ckey .k.t-plin i{background:#d9a441}
+.cm{break-after:avoid;margin:10px 0 3px;border-bottom:1px solid #d8b98a;padding-bottom:3px}
+.cm h4{font-family:'Cormorant Garamond';font-weight:600;font-size:18px;letter-spacing:2px;margin:0;color:var(--ink)}
+.cm p{margin:0;font-family:'Cormorant Garamond';font-style:italic;font-size:14px;color:var(--gold);line-height:1.3}
+.ev{display:grid;grid-template-columns:12.5mm 33mm 1fr;gap:0 6px;padding:1.5px 0 1.5px 6px;border-left:2.5px solid var(--c);margin:1.5px 0;break-inside:avoid;font-size:9.4px;line-height:1.4}
+.ev .d{font-weight:600;font-size:9px;color:var(--ink)}
+.ev .sy{white-space:nowrap}.ev .gl{font-family:AstroGlyphs;font-size:13px;color:var(--blue)}.ev .gl.gold{color:var(--gold)}
+.ev .ac{font-size:8px;font-weight:600;color:var(--blue);letter-spacing:.5px}
+.ev .ag{font-family:AstroGlyphs;font-size:11px;color:var(--c);margin:0 2px}
+.ev .rd{font-size:9px;font-weight:600;color:var(--c);margin-left:2px}
+.ev .wh{font-size:7.4px;color:var(--soft);letter-spacing:.2px;margin-left:5px}
+.ev .moon{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px;border:1.4px solid var(--gold)}
+.ev .moon.new{background:var(--ink);border-color:var(--ink)}.ev .moon.full{background:#f3d98f}
+.ev.star{background:rgba(47,109,181,.06)}
+.ev.t-nou,.ev.t-plin{background:rgba(217,164,65,.07)}
+.ev .do{margin-top:1px;color:var(--ink)}.ev .do b,.eclc .do b{color:var(--gold);font-weight:600}
+.eclc{display:grid;grid-template-columns:26mm 1fr;gap:10px;border:1px solid #b9a3d0;background:rgba(246,240,250,.8);border-radius:7px;padding:6px 11px;margin:6px 0;break-inside:avoid}
+.eclc .mini svg{width:26mm;height:26mm}.eclc .od{font-family:'Cormorant Garamond';font-size:17px;font-weight:600;color:var(--plum)}
+.eclc .lab{color:var(--plum)}.eclc p{margin:3px 0;font-size:9.8px}
+.ch.story+.ch.cal{break-before:auto;margin-top:26px}
+.ch.cal .num,.ch.cal h2,.ch.cal .sub,.ch.cal .intro,.ch.cal .ckey{break-after:avoid}
+/* eclipse chapter + month by month (30 oct: plain words, no glyph rows) */
+.ch.story+.ch.ecls{break-before:auto;margin-top:26px}
+.ch.ecls .num,.ch.ecls h2,.ch.ecls .sub,.ch.ecls .intro,.ch.mm .num,.ch.mm h2,.ch.mm .sub,.ch.mm .intro{break-after:avoid}
+.eclc .touch{font-size:9.4px;color:var(--plum);font-weight:600;margin-top:2px}
+.ch.mm .cm{margin-top:12px}
+.ch.mm .mp{margin:4px 0 5px;font-size:10.2px;line-height:1.5}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:3px 0 4px}
+.mc{border:1px solid #e3cfa6;background:rgba(255,250,240,.85);border-radius:6px;padding:5px 9px;break-inside:avoid;font-size:9.4px;line-height:1.42}
+.mc.full{background:rgba(253,245,222,.9)}.mc.ecl{border-color:#b9a3d0;background:rgba(246,240,250,.8)}
+.mc .mh{font-size:9px;letter-spacing:.6px;color:var(--ink)}.mc .mh b{color:var(--gold);font-weight:600}
+.mc .moon{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.4px solid var(--gold)}
+.mc .moon.new{background:var(--ink);border-color:var(--ink)}.mc .moon.full{background:#f3d98f}
+.mc .mw{font-size:8.4px;color:var(--soft);margin:1px 0 2px}
+.mc p{margin:2px 0}.mc .do b{color:var(--gold);font-weight:600}
+.mc .touch{font-size:8.6px;color:var(--blue);font-weight:600}
+.mblk{break-inside:avoid}
+.ch.mm .cm{margin-top:7px}.ch.mm .mp{font-size:9.9px;line-height:1.45;margin:3px 0 4px}
+.mc{font-size:9.1px;line-height:1.36;padding:4px 8px}.mgrid{gap:5px;margin:2px 0 3px}
+/* 30 oct: story first, the astrology in small grey brackets */
+.astro{font-size:.86em;color:#8b8195;font-style:italic}
+div.astro{display:block;margin-top:3px;font-size:8.2px;line-height:1.35}
+.mc .mw{font-size:8.4px;color:var(--gold);letter-spacing:.2px}
+.ch.ecls+.ch.mm{break-before:auto;margin-top:26px}
+/* "Povestea anului tău": the ~2 page story right after the cover */
+.ch.prolog h2{margin-top:10mm;text-align:center}
+.ch.prolog>.sub{text-align:center;margin-bottom:7mm}
+.ch.prolog p{font-family:'Cormorant Garamond';font-size:16.4px;line-height:1.62;margin:0 0 12px;text-align:justify;hyphens:auto}
+.ch.prolog>.sub+p::first-letter{float:left;font-size:54px;line-height:.82;padding:5px 7px 0 0;color:var(--gold)}
+.ch.prolog h3{text-align:center;font-size:22px;margin:22px 0 8px;color:var(--plum)}
+.ch.prolog .rem{text-align:center;font-style:italic}
+/* fast planets (Mars, Venus, Mercury): ribbon + spiral wheel, fast.py */
+.fast{margin:6px 0 12px}
+.fast>.lab{margin-bottom:2px}
+.fkey{font-size:8.2px;color:var(--soft);margin:1px 0 2px}.fkey b{color:var(--ink);font-weight:600}
+.fleg{display:flex;flex-wrap:wrap;gap:3px 14px;font-size:8.2px;color:var(--soft);margin:3px 0 4px}
+.fleg span{display:inline-flex;align-items:center;gap:4px}
+.fleg .hz{display:inline-block;width:16px;height:9px;border:1px solid #bbb;border-radius:2px;background:repeating-linear-gradient(45deg,#ccc 0 1.5px,transparent 1.5px 4px)}
+.fw{display:flex;gap:6mm;align-items:center;break-inside:avoid;margin-top:2px}
+.fwh{flex:0 0 80mm}.fwt{flex:1}
+.fwt .expl{font-size:8.8px}
+/* planet sections: name as title, theme under it (3 nov 2026) */
+.plh{break-after:avoid;margin:18px 0 6px}
+.plh h3{font-size:24px;margin:0;line-height:1.1}
+.plh h3 .g{font-size:20px}
+.pls{font-family:'Cormorant Garamond';font-style:italic;font-size:16.5px;line-height:1.2;margin-top:1px}
+.ch.prolog .plh h3{text-align:center}
+p.tale{font-family:'Cormorant Garamond';font-size:14.6px;line-height:1.5;margin:0 0 8px}
+.datelab{margin:10px 0 3px;border-top:1px solid #e4d3b4;padding-top:7px}
+/* "What X touches in your chart" (contacts.py, 3 nov 2026) */
+.cbox{border:1px solid #d8b98a;border-radius:6px;background:rgba(255,250,242,.8);padding:8px 12px 6px;margin:8px 0 10px}
+.cbox>.lab{margin-bottom:4px;break-after:avoid}
+.crow{display:flex;flex-wrap:wrap;gap:0 10px;align-items:center;padding:5px 0;border-top:1px solid #efe2cb}
+.crow.conj{background:linear-gradient(90deg,rgba(241,223,182,.55),transparent);margin:0 -6px;padding:5px 6px}
+.cg{flex:0 0 62px;display:flex;align-items:center;gap:3px;font-size:15px}
+.cg .g{font-family:AstroGlyphs;color:var(--blue)}.cg .g.n{color:var(--ink);font-family:AstroGlyphs,Inter;font-size:13px}
+.cg .ca{font-family:AstroGlyphs;color:var(--gold);font-size:14px}
+.ct{flex:1;font-size:10px;line-height:1.35}.ct .cnm{color:var(--soft)}
+.cmean{font-family:'Cormorant Garamond';font-style:italic;font-size:13px;color:var(--plum);line-height:1.2}
+.cd{flex:0 0 40%;font-size:9.2px;color:var(--soft);line-height:1.35;text-align:right}.cd b{color:var(--ink);font-weight:600}
+.corb{font-size:8px;color:var(--soft);font-style:italic;margin-top:3px;border-top:1px solid #efe2cb;padding-top:3px}
+.cnone{font-size:10px;margin:2px 0}
+
+.cnote{flex:0 0 100%;box-sizing:border-box;padding:2px 0 1px 72px;font-size:9.8px;line-height:1.42;color:var(--ink)}
+.crow{break-inside:avoid}
+
+/* no birth hour (7 nov 2026) */
+.bigs.two{grid-template-columns:1fr 1fr}
+.bwn{display:block;font-family:Inter;font-size:8px;color:var(--soft);letter-spacing:.3px;margin-top:2px}
+.rem.notime{font-family:Inter;font-size:10px;line-height:1.55;text-align:left!important;font-style:normal!important;margin:4px 0 14px}
+.hn.pg{font-family:AstroGlyphs;font-size:19px;color:var(--gold)}
+.pgs{font-family:Inter;font-size:8.6px;color:var(--soft);margin-left:4px}
+.pgrid{grid-template-rows:repeat(5,auto)}
+.legend2.asps{margin-bottom:12px}
+
+.thanks{margin-top:14px;font-family:'Cormorant Garamond';font-size:14px;line-height:1.4;font-style:italic;text-align:center;color:#6f6578;break-inside:avoid}
+.thanks .sig{display:inline-block;margin-top:4px;font-style:normal;letter-spacing:.12em;color:#b5893a}
